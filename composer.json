@@ -1,19 +1,15 @@
 {
     "name": "artisan-build/crate-server",
     "description": "The server package for Crate private Composer registry integrations.",
-    "keywords": ["crate", "composer", "laravel", "server", "registry"],
+    "keywords": [
+        "crate",
+        "composer",
+        "laravel",
+        "server",
+        "registry"
+    ],
     "license": "MIT",
     "type": "library",
-    "version": "1.0.0",
-    "repositories": [
-        {
-            "type": "path",
-            "url": "../crate-contracts",
-            "options": {
-                "symlink": true
-            }
-        }
-    ],
     "require": {
         "php": "^8.3",
         "artisan-build/built-for-cloud": "^0.2",
